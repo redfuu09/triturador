@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "triturador:celestial_crusher"
+    },
+    "title": {
+      "translate": "advancement.triturador.celestial"
+    },
+    "description": {
+      "translate": "advancement.triturador.celestial.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "triturador:celestial_crusher"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "triturador:netherite"
+}

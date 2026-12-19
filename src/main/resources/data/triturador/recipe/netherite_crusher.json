@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "NNN",
+    "NCN",
+    "BBB"
+  ],
+  "key": {
+    "N": "minecraft:netherite_ingot",
+    "C": "triturador:diamond_crusher",
+    "B": "minecraft:beacon"
+  },
+  "result": {
+    "id": "triturador:netherite_crusher"
+  }
+}

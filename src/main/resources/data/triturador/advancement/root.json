@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "triturador:stone_crusher"
+    },
+    "title": {
+      "translate": "advancement.triturador.root"
+    },
+    "description": {
+      "translate": "advancement.triturador.root.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "background": "minecraft:block/stone"
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "triturador:stone_crusher"
+          }
+        ]
+      }
+    }
+  }
+}

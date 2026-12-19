@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "triturador:iron_dust"
+    },
+    "title": {
+      "translate": "advancement.triturador.first_dust"
+    },
+    "description": {
+      "translate": "advancement.triturador.first_dust.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "triturador:iron_dust"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "triturador:root"
+}

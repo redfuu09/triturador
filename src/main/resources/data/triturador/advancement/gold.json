@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "triturador:gold_crusher"
+    },
+    "title": {
+      "translate": "advancement.triturador.gold"
+    },
+    "description": {
+      "translate": "advancement.triturador.gold.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "triturador:gold_crusher"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "triturador:iron"
+}

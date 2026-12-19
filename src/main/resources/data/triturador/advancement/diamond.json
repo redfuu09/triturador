@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "triturador:diamond_crusher"
+    },
+    "title": {
+      "translate": "advancement.triturador.diamond"
+    },
+    "description": {
+      "translate": "advancement.triturador.diamond.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "triturador:diamond_crusher"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "triturador:gold"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DND",
+    "NCN",
+    "DND"
+  ],
+  "key": {
+    "D": "minecraft:diamond_block",
+    "N": "minecraft:netherite_scrap",
+    "C": "triturador:gold_crusher"
+  },
+  "result": {
+    "id": "triturador:diamond_crusher"
+  }
+}

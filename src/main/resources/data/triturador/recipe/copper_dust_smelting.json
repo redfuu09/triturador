@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": "triturador:copper_dust",
+  "result": {
+    "id": "minecraft:copper_ingot"
+  },
+  "experience": 0.1,
+  "cookingtime": 100
+}

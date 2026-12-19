@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "OPO",
+    "PBP",
+    "ODO"
+  ],
+  "key": {
+    "O": "minecraft:obsidian",
+    "P": "minecraft:piston",
+    "B": "minecraft:iron_block",
+    "D": "minecraft:diamond"
+  },
+  "result": {
+    "id": "triturador:stone_crusher"
+  }
+}

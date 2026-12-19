@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GIG",
+    "ICI",
+    "EGE"
+  ],
+  "key": {
+    "G": "minecraft:gold_block",
+    "I": "minecraft:iron_block",
+    "C": "triturador:stone_crusher",
+    "E": "minecraft:emerald_block"
+  },
+  "result": {
+    "id": "triturador:iron_crusher"
+  }
+}

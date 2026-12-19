@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "triturador:netherite_crusher"
+    },
+    "title": {
+      "translate": "advancement.triturador.netherite"
+    },
+    "description": {
+      "translate": "advancement.triturador.netherite.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "triturador:netherite_crusher"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "triturador:diamond"
+}

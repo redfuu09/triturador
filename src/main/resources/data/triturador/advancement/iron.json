@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "triturador:iron_crusher"
+    },
+    "title": {
+      "translate": "advancement.triturador.iron"
+    },
+    "description": {
+      "translate": "advancement.triturador.iron.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "triturador:iron_crusher"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "triturador:root"
+}
