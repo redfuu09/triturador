@@ -1,0 +1,22 @@
+# Build / saída
+build/
+.gradle/
+run/
+out/
+*.class
+*.jar
+
+# Ambiente / segredos
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+credentials*
+
+# IDE / SO
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
